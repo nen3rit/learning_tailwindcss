@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Tailwind CSS</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="text-grey-600 font-[google-sans-code]">
+     <div> <!--!--content wrapper--! -->
+        <div>
+            <nav>
+                <div>
+                    <h1 class="font-bold uppercase p-4 border-b border-grey-100">
+                        <a href="/" class="text-green-500 sm:text-red-500 ">Food Menu</a>   <!--#ff6363, #e2e2d5, #888883-->
+                    </h1>
+                </div>
+                <ul>
+                    <li class="text-grey-700 font-bold">
+                        <a href="#">
+                            <span>Home</span>  
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>About</span>  
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span>Contact</span>  
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div> <!--end of nav!-->
+        <main class="px-16 py-6">
+            <div class="flex justify-end">
+                <a href="#" class="text-[#ff6363]">Log In</a>
+                <a href="#" class="text-[#ff6363] ml-2">Sign Up</a>
+            </div>
+            <header>
+                <h2 class="text-grey-700 text-6xl font-semibold">Recipes</h2>
+                <h3 class="text-2xl font-semibold">for Foodies</h3>
+            </header>
+            <div>
+                <h4 class="font-bold mt-12 pb-2 border-b border-grey-200">Latest Recipes</h4>
+                <div>
+                    <!--cards go here-->
+                    <div class="mt-8">
+                        <img src="/assets/imgs/img5.jpg" alt="pot of beans porridge">
+                        <div>
+                            <span>Beans Porridge</span>
+                            <span>Recipe by Nenrit</span>
+                        </div>
+                    </div>
+                </div>
+                <h4 class="font-bold mt-12 pb-2 border-b border-grey-200">Popular Dishes</h4>
+                <div class="mt-8">
+                    <!-- !--cards go here--! -->
+                </div>
+                <div class="flex justify-center">
+                    <div class="bg-[#e2e2d5] text-[#888883]">Load more</div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
