@@ -1,4 +1,5 @@
 
+@import "tailwindcss";
 
 .google-sans-code {
   font-family: "Google Sans Code", monospace;
@@ -10,7 +11,7 @@
 }
 
 .card {
-    @apply ;
+    @apply bg-white rounded overflow-hidden shadow-md hover:shadow-lg relative;
 }
 
 .badge {

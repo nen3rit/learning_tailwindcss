@@ -1,0 +1,27 @@
+{
+  "name": "learning_tailwindcss",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+
+"scripts": {
+  "dev": "npx @tailwindcss/cli -i ./src/style.css -o ./public/output.css --watch"
+  }
+
+,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nen3rit/learning_tailwindcss.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nen3rit/learning_tailwindcss/issues"
+  },
+  "homepage": "https://github.com/nen3rit/learning_tailwindcss#readme",
+  "dependencies": {
+    "tailwindcss": "^4.2.4"
+  }
+}
